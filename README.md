@@ -1,5 +1,7 @@
 # File Integrity Lab
 
+[Open the live File Integrity Lab demo](https://file-integrity-lab-20261211.windyplume1024.chatgpt.site)
+
 A student cybersecurity project that checks whether a file has been changed using SHA-256 hashing.
 
 ## Features
